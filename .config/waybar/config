@@ -1,0 +1,138 @@
+{
+	"layer": "top", // Waybar at top layer
+	"position": "top", // Waybar position (top|bottom|left|right)
+//	"width": 1280, // Waybar width
+
+	// Choose the order of the modules
+	"modules-left": [
+		"clock",
+		"custom/weather",
+//		"custom/music"
+		"hyprland/window"
+	],
+	"modules-center": [
+		"hyprland/workspaces"
+	],
+	"modules-right": [
+		"pulseaudio",
+		"custom/updates",
+//		"custom/pacman",
+		"custom/cheat",
+		"tray",
+		"custom/lock",
+		"custom/power"
+	],
+
+	// Modules-left
+	"clock": {
+		"tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+		"format-alt": " {:%d/%m/%Y}",
+		"format": "󰥔  {:%H:%M}"
+	},
+	"custom/weather": {
+		"format": "{text}°",
+		"tooltip": true,
+		"interval": 3600,
+		"exec": "wttrbar --location Bognor+20Regis --nerd --mph --hide-conditions",
+		"return-type": "json"
+	},
+	"custom/music": {
+		"format": "  {}",
+		"escape": true,
+		"interval": 5,
+		"tooltip": false,
+		"exec": "playerctl metadata --format='{{ title }}'",
+		"on-click": "playerctl play-pause",
+		"max-length": 50
+	},
+	"hyprland/window": {
+		"format": "{}",
+		"icon":true,
+		"icon-size" : 20
+	},
+
+	// Modules-center
+		"hyprland/workspaces": {
+		"format": "{icon}",
+		"sort-by-number": true,
+		"active-only": false,
+		"format-icons": {
+			"1": "",
+			"2": "",
+			"3": "",
+			"4": "",
+			"5": "",
+			"6": "",
+			"7": "",
+			"8": "",
+			"9": "",
+			"10": "",
+			"urgent": "",
+			"focused": "",
+			"default": ""
+		},
+		"on-click": "activate",
+		"on-scroll-up": "hyprctl dispatch workspace e+1",
+		"on-scroll-down": "hyprctl dispatch workspace e-1",
+		"persistent-workspaces": {
+			"*" : 5,
+		}
+	},
+
+	// Modules-right
+	"pulseaudio": {
+		"scroll-step": 5, // %, can be a float
+		"format": "{icon} {volume}%",
+		"format-muted": " muted",
+		"format-icons": {
+			"default": [
+				"",
+				"",
+				" "
+			]
+		},
+		"on-click": "pavucontrol"
+	},
+	"custom/pacman": {
+		"format": "<big>󰏖</big>  {}",
+		"interval": 7200,                     // every 2 hours
+		"exec": "i=$(checkupdates --nocolor); echo \"$i\" |wc -l; echo \"$i\" |column -t |tr '\n' '\r'", // # of updates and tooltip details
+		"exec-if": "exit 0",                  // always run; consider advanced run conditions
+		"on-click": "alacritty -e arch-update", // update system
+		"signal": 8
+	},
+	"custom/updates": {
+		"format": "{} {icon}",
+		"return-type": "json",
+		"format-icons": {
+			"has-updates": "󱍷",
+			"updated": "󰂪",
+		},
+		"exec-if": "which waybar-module-pacman-updates",
+		"exec": "waybar-module-pacman-updates --interval-seconds 5 --network-interval-seconds 7200 --network-interval-seconds",
+		"on-click": "foot -e update"
+	},
+	"custom/cheat": {
+		"format": " Cheat", // Icon: keyboard
+		"on-click": "~/.config/waybar/scripts/keyhint.sh",
+		"tooltip": true,
+		"tooltip-format": "Keybinds cheatsheet"
+	},
+	"tray": {
+		"icon-size": 21,
+		"spacing": 10
+	},
+	"custom/lock": {
+		"format": "",
+		"on-click": "sh -c '(sleep 0.5s; swaylock --grace 0)' & disown",
+		"tooltip": true,
+		"tooltip-format": "Lock screen"
+	},
+	"custom/power": {
+		"format": "󰐥",
+//		"on-click": "~/.config/hypr/scripts/rofi_powermenu",
+		"on-click": "nwgbar",
+		"tooltip": true,
+		"tooltip-format": "Log out"
+	}
+}

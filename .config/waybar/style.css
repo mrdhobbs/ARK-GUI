@@ -1,0 +1,110 @@
+@import "colors.css";
+
+* {
+  font-family: "FiraCode Nerd Font";
+  font-size: 18px;
+  color: @text;
+  border: 0px;
+  padding: 0px 5px;
+  min-height: 27px;
+  background: transparent;
+}
+
+tooltip {
+  background-color: transparent;
+  border: none;
+}
+
+tooltip label {
+  background-color: shade(@hltext, 0.9);
+  border-radius: 5px;
+  padding: 8px;
+  margin: 8px;
+  border: 2px solid shade(@border, 1);
+  font-size: 15px;
+}
+
+#waybar {
+  background: transparent;
+  margin: 5px;
+}
+
+.modules-left,
+.modules-right {
+  background-color: shade(@base, 0.5);
+  border-radius: 10px;
+  border: 2px solid shade(@border, 1);
+  padding: 0px 10px;
+}
+
+#workspaces {
+}
+
+#workspaces button {
+  background-color: @hltext;
+  border-radius: 5px;
+  border: 2px solid shade(@border, 1);
+  padding: 3px 23px 3px 15px;
+  margin: 0px 5px;
+}
+
+#workspaces button:hover {
+  color: @hltext;
+  background-color: @highlight;
+  border: 2px solid shade(@highlight, 1);
+}
+
+#workspaces button:hover * {
+  color: @hltext;
+}
+
+#workspaces * {
+  color: @text;
+}
+
+#workspaces button.active {
+  color: @hltext;
+  background-color: @highlight;
+}
+
+#workspaces button.active * {
+  color: @hltext;
+}
+
+#workspaces button.empty {
+  color: @base;
+}
+
+#workspaces button.empty * {
+color: @base;
+}
+
+#clock,
+#custom-weather,
+#custom-music,
+#pulseaudio,
+#custom-pacman,
+#custom-updates,
+#custom-cheat,
+#tray,
+#custom-lock,
+#custom-power {
+  background-color: @hltext;
+  border-radius: 5px;
+  border: 2px solid shade(@border, 1);
+  padding: 3px 10px;
+  margin: 5px;
+}
+
+#clock:hover,
+#custom-weather:hover,
+#custom-music:hover,
+#pulseaudio:hover,
+#custom-pacman:hover,
+#custom-updates:hover,
+#custom-cheat:hover,
+#tray:hover,
+#custom-lock:hover,
+#custom-power:hover {
+  border: 2px solid shade(@highlight, 1);
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "key": "HAS_RESET_PLAYERPREFS",
+    "value": 1
+  },
+  {
+    "key": "SETTINGS_LANGUAGE",
+    "value": 0
+  },
+  {
+    "key": "SETTINGS_COUNTRY",
+    "value": 48
+  },
+  {
+    "key": "SHOW_INTRO_MAIN_MENU",
+    "value": 1
+  },
+  {
+    "key": "HAS_PLAYED_INTRODUCTION",
+    "value": 1
+  },
+  {
+    "key": "SETTINGS_CAMERA_PRESET",
+    "value": 0
+  },
+  {
+    "key": "FREEROAM_FINLAND_TAPE_0",
+    "value": 1
+  },
+  {
+    "key": "SETTINGS_MASTER_VOLUME",
+    "value": 10
+  },
+  {
+    "key": "SETTINGS_MUSIC_VOLUME",
+    "value": 8
+  },
+  {
+    "key": "SHOWN_CAREER_INTRO",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1967",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1967_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1968",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1968_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1969",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1969_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1970",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1970_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1971",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1971_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1972",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1972_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1973",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1973_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1974",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1974_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1975",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1975_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1976",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1976_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1977",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1977_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1978",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1978_BONUS",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1979",
+    "value": 1
+  },
+  {
+    "key": "UNLOCKABLE_1979_BONUS",
+    "value": 1
+  },
+  {
+    "key": "SETTINGS_GHOSTS",
+    "value": 0
+  },
+  {
+    "key": "GAME_SETTINGS_GDPR_SETTING",
+    "value": 1
+  },
+  {
+    "key": "HAS_SEEN_PRIVACY_POLICY",
+    "value": 1
+  },
+  {
+    "key": "the esky v1_livery",
+    "value": 0
+  },
+  {
+    "key": "GROUP_2",
+    "value": 4
+  },
+  {
+    "key": "the meanie_livery",
+    "value": 2
+  },
+  {
+    "key": "la montaine_livery",
+    "value": 4
+  },
+  {
+    "key": "das 220_livery",
+    "value": 3
+  },
+  {
+    "key": "das 119i_livery",
+    "value": 2
+  },
+  {
+    "key": "le gorde_livery",
+    "value": 4
+  },
+  {
+    "key": "la regina_livery",
+    "value": 0
+  },
+  {
+    "key": "LAST_FREEROAM_LOCATION",
+    "value": 0
+  },
+  {
+    "key": "the esky v2_livery",
+    "value": 0
+  },
+  {
+    "key": "FREEROAM_FINLAND_RALLY_0",
+    "value": 1
+  },
+  {
+    "key": "FREEROAM_FINLAND_VIEW_1",
+    "value": 1
+  },
+  {
+    "key": "FREEROAM_FINLAND_VIEW_2",
+    "value": 1
+  },
+  {
+    "key": "FREEROAM_FINLAND_RALLY_1",
+    "value": 1
+  },
+  {
+    "key": "FREEROAM_FINLAND_RALLY_3",
+    "value": 1
+  },
+  {
+    "key": "FREEROAM_FINLAND_VIEW_4",
+    "value": 1
+  },
+  {
+    "key": "FREEROAM_FINLAND_TAPE_1",
+    "value": 1
+  },
+  {
+    "key": "FREEROAM_FINLAND_VIEW_0",
+    "value": 1
+  },
+  {
+    "key": "FREEROAM_FINLAND_TAPE_4",
+    "value": 1
+  },
+  {
+    "key": "FREEROAM_FINLAND_TAPE_2",
+    "value": 1
+  },
+  {
+    "key": "FREEROAM_FINLAND_RALLY_4",
+    "value": 1
+  }
+]

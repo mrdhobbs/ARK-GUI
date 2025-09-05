@@ -1,0 +1,4 @@
+[Added Associations]
+application/x-shellscript=geany.desktop;
+application/java-archive=org.gnome.FileRoller.desktop;
+image/png=gimp.desktop;
